@@ -1,0 +1,17 @@
+{
+  "name": "uxd-usability-testing-5user-script",
+  "displayName": "Running 5-User Moderated Usability Tests with Non-Leading Tasks (Tổ chức kiểm thử khả dụng 5 người dùng với kịch bản không dẫn dắt)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-usability-testing-5user-script",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Running 5-User Moderated Usability Tests with Non-Leading Tasks | Tổ chức kiểm thử khả dụng 5 người dùng với kịch bản không dẫn dắt - Lập kế hoạch và thực hiện kiểm thử khả dụng có",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-usability-testing-5user-script (Tổ chức kiểm thử khả dụng 5 người dùng với kịch bản không dẫn dắt) to my current task",
+    "Validate inputs and checklist for uxd-usability-testing-5user-script"
+  ]
+}
